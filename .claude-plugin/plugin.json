@@ -1,0 +1,10 @@
+{
+  "name": "night-raven",
+  "version": "0.1.0",
+  "description": "Night Raven: near-black with a cyan rim-lit raven gliding in the corner.",
+  "author": { "name": "Josip Pavlovic", "url": "https://github.com/pavlovicjosip" },
+  "homepage": "https://github.com/pavlovicjosip/night-raven",
+  "repository": "https://github.com/pavlovicjosip/night-raven",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT"
+}

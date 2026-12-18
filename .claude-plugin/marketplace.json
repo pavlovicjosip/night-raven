@@ -1,0 +1,6 @@
+{
+  "name": "night-raven",
+  "owner": { "name": "pavlovicjosip" },
+  "metadata": { "description": "Night Raven, a dark cyan theme for the Claude desktop app." },
+  "plugins": [{ "name": "night-raven", "source": "./" }]
+}
